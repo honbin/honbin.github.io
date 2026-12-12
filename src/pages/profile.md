@@ -44,9 +44,12 @@ TypeScript / Node.js / React / Next.js / AWS (CDK) / MySQL
 
 Ruby / Ruby on Rails / Scala
 
+Swift / SwiftUI (iOS)
+
 Rust (Personal Projects)
 
 ## Links
 
+- [makerbee](https://makerbee.jp/#products)
 - [GitHub](https://github.com/honbin)
 - [Blog](/blog/)
