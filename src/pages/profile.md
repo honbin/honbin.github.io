@@ -50,6 +50,6 @@ Rust (Personal Projects)
 
 ## Links
 
-- [makerbee](https://makerbee.jp/#products)
+- [Apps (makerbee)](https://makerbee.jp/#products)
 - [GitHub](https://github.com/honbin)
 - [Blog](/blog/)
