@@ -8,6 +8,7 @@ Personal site & blog, built with Astro. Deployed to GitHub Pages (custom domain:
 npm install
 npm run dev      # http://localhost:4321
 npm run build    # output to dist/
+npm test         # also run in CI; deploy waits for it
 ```
 
 ## Add a post
